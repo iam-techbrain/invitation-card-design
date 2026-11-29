@@ -3,27 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Ritesh Weds Shagun — Shubh Vivaah | Royal Wedding Invitation</title>
-  <meta name="title" content="Ritesh Weds Shagun — Shubh Vivaah | Royal Wedding Invitation" />
-  <meta name="description" content="卐 ॥ श्री गणेशाय नमः ॥ 卐 Together with their families, Ritesh &amp; Shagun cordially invite you to celebrate their auspicious wedding on Wednesday, 09 December 2026 at New Durga Marriage Hall, Shastri Nagar, Patna." />
+  <title>Ritesh Anand Weds Shagun Arya — Shubh Vivaah | Royal Wedding Invitation</title>
+  <meta name="title" content="Ritesh Anand Weds Shagun Arya — Shubh Vivaah | Royal Wedding Invitation" />
+  <meta name="description" content="卐 ॥ श्री गणेशाय नमः ॥ 卐 Together with their families, Ritesh Anand &amp; Shagun Arya cordially invite you to celebrate their auspicious wedding on Wednesday, 09 December 2026 at New Durga Marriage Hall, Shastri Nagar, Patna." />
   <meta name="theme-color" content="#5a0c1a" />
 
   <!-- Open Graph / WhatsApp / Facebook -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Ritesh Weds Shagun — Shubh Vivaah | Royal Wedding Invitation" />
-  <meta property="og:description" content="卐 ॥ श्री गणेशाय नमः ॥ 卐 Auspicious Wedding Celebration of Ritesh &amp; Shagun on Wednesday, 09 December 2026 at New Durga Marriage Hall, Patna." />
+  <meta property="og:title" content="Ritesh Anand Weds Shagun Arya — Shubh Vivaah | Royal Wedding Invitation" />
+  <meta property="og:description" content="卐 ॥ श्री गणेशाय नमः ॥ 卐 Auspicious Wedding Celebration of Ritesh Anand &amp; Shagun Arya on Wednesday, 09 December 2026 at New Durga Marriage Hall, Patna." />
   <meta property="og:image" content="og-image.jpg" />
   <meta property="og:image:secure_url" content="og-image.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Ritesh Weds Shagun — Royal Wedding Invitation Card" />
+  <meta property="og:image:alt" content="Ritesh Anand Weds Shagun Arya — Royal Wedding Invitation Card" />
   <meta property="og:site_name" content="Shubh Vivaah Invitation" />
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Ritesh Weds Shagun — Shubh Vivaah | Royal Wedding Invitation" />
-  <meta name="twitter:description" content="Auspicious Wedding Celebration of Ritesh &amp; Shagun on Wednesday, 09 December 2026 at New Durga Marriage Hall, Patna." />
+  <meta name="twitter:title" content="Ritesh Anand Weds Shagun Arya — Shubh Vivaah | Royal Wedding Invitation" />
+  <meta name="twitter:description" content="Auspicious Wedding Celebration of Ritesh Anand &amp; Shagun Arya on Wednesday, 09 December 2026 at New Durga Marriage Hall, Patna." />
   <meta name="twitter:image" content="og-image.jpg" />
 
   <!-- Tailwind CSS -->
@@ -92,22 +92,19 @@
 
     /* Mobile Invitation Chassis */
     .invite-container {
-      background: linear-gradient(180deg, #fcf7f6 0%, #faeeec 25%, #fcf5f3 50%, #f7e8e5 80%, #fcf7f6 100%);
+      background-color: #fcf7f6;
+      background-image:
+        radial-gradient(rgba(201, 154, 62, 0.1) 1.2px, transparent 1.2px),
+        radial-gradient(rgba(110, 17, 36, 0.05) 1.2px, transparent 1.2px),
+        linear-gradient(180deg, #fcf7f6 0%, #faeeec 25%, #fcf5f3 50%, #f7e8e5 80%, #fcf7f6 100%);
+      background-size: 26px 26px, 26px 26px, 100% 100%;
+      background-position: 0 0, 13px 13px, 0 0;
       box-shadow: 0 30px 80px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(201, 154, 62, 0.3);
       position: relative;
       overflow-x: hidden;
       min-height: 100vh;
       width: 100%;
       max-width: 440px;
-    }
-
-    /* Subtle Royal Linen Texture */
-    .bg-damask {
-      background-image: 
-        radial-gradient(rgba(201, 154, 62, 0.08) 1.2px, transparent 1.2px),
-        radial-gradient(rgba(110, 17, 36, 0.04) 1.2px, transparent 1.2px);
-      background-size: 26px 26px;
-      background-position: 0 0, 13px 13px;
     }
 
     /* 3D Book Scene & Flips */
@@ -228,12 +225,12 @@
   <canvas id="petalsCanvas"></canvas>
 
   <!-- Main Mobile Invitation Chassis -->
-  <div id="mainShell" class="invite-container bg-damask min-h-screen relative flex flex-col justify-start">
+  <div id="mainShell" class="invite-container min-h-screen relative flex flex-col justify-start">
 
     <!-- Simple Music Toggle Button (Clean, bottom-right floating pill) -->
     <button id="mainAudioBtn" onclick="toggleMusic()" aria-label="Toggle Wedding Music" title="Play / Pause Wedding Music"
       class="fixed bottom-6 right-5 sm:right-[calc(50%-195px)] z-40 w-12 h-12 rounded-full bg-white/95 text-royal-maroon border border-royal-gold/60 shadow-[0_4px_18px_rgba(110,17,36,0.25)] flex items-center justify-center gap-[2.5px] transition-transform active:scale-90 hover:scale-105 backdrop-blur-md">
-      <div id="equalizerGraphic" class="flex items-end gap-[2px] h-4.5 eq-paused">
+      <div id="equalizerGraphic" class="flex items-end gap-[2px] h-4 eq-paused">
         <span class="eq-bar"></span>
         <span class="eq-bar"></span>
         <span class="eq-bar"></span>
@@ -244,7 +241,7 @@
     <!-- =========================================================
          1. 3D ROYAL BOOK COVER OVERLAY ("TAP THE BOOK TO OPEN")
     ========================================================== -->
-    <div id="bookOverlay" class="book-stage fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-xs select-none">
+    <div id="bookOverlay" class="book-stage fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm select-none">
       
       <!-- 3D Book Cover Card -->
       <div id="bookCoverCard" onclick="openInvitationBook()" role="button" tabindex="0" aria-label="Tap to open wedding book"
@@ -277,7 +274,7 @@
 
         <!-- Top Sacred Shloka -->
         <div class="text-center pt-3 z-10">
-          <p class="font-hindi text-royal-goldLight text-xs tracking-widest opacity-90">卐 ॥ श्री गणेशाय नमः ॥ 卐</p>
+          <p class="font-hindi text-royal-goldLight text-xs tracking-widest opacity-95">卐 ॥ श्री गणेशाय नमः ॥ 卐</p>
         </div>
 
         <!-- Center Lord Ganesha Emblem & Shubh Vivaah Title -->
@@ -311,13 +308,13 @@
 
           <div class="w-32 h-[1px] bg-gradient-to-r from-transparent via-royal-goldLight to-transparent my-4"></div>
 
-          <!-- RITESH & SHAGUN -->
+          <!-- RITESH ANAND & SHAGUN ARYA -->
           <p class="font-cormorant italic text-3xl sm:text-4xl text-royal-cream font-medium tracking-wide">
             Ritesh <span class="text-royal-goldLight text-2xl font-light">&amp;</span> Shagun
           </p>
-          <p class="font-hindi text-sm text-royal-goldLight/90 mt-1">रितेश परिणय शगुन</p>
+          <p class="font-hindi text-sm text-royal-goldLight/95 mt-1">रितेश आनंद परिणय शगुन आर्या</p>
           
-          <p class="font-montserrat text-[11px] tracking-[0.25em] text-royal-goldLight/80 uppercase mt-3">
+          <p class="font-montserrat text-[11px] tracking-[0.25em] text-royal-goldLight/85 uppercase mt-3">
             09 • DECEMBER • 2026 | PATNA
           </p>
         </div>
@@ -339,63 +336,63 @@
     </div>
 
     <!-- =========================================================
-         2. HERO SECTION (ROYAL ARCH WITH FLORAL JHUMKAS & COUPLE)
+         2. HERO SECTION (ROYAL WINE BACKDROP + PALACE ARCH)
     ========================================================== -->
-    <section class="relative pt-6 pb-8 px-5 overflow-hidden">
+    <section class="relative pt-6 pb-10 px-5 overflow-hidden bg-gradient-to-b from-[#4a0714] via-[#5c0d1c] to-[#3a040f] rounded-b-[34px] shadow-[0_14px_35px_rgba(58,4,15,0.35)]">
       
       <!-- Hanging Floral Jhumkas on Top-Left & Top-Right -->
       <div class="absolute top-0 left-2 pointer-events-none z-20">
         <svg class="w-24 h-32 text-pink-300 drop-shadow-sm" viewBox="0 0 100 140" fill="none">
-          <circle cx="20" cy="15" r="14" fill="#f8b4c0" opacity="0.9"/>
+          <circle cx="20" cy="15" r="14" fill="#f8b4c0" opacity="0.95"/>
           <circle cx="20" cy="15" r="8" fill="#e57388"/>
-          <circle cx="36" cy="22" r="11" fill="#fad2da" opacity="0.85"/>
+          <circle cx="36" cy="22" r="11" fill="#fad2da" opacity="0.9"/>
           <circle cx="36" cy="22" r="6" fill="#f096a7"/>
-          <circle cx="10" cy="32" r="10" fill="#fad2da" opacity="0.85"/>
-          <line x1="20" y1="28" x2="20" y2="75" stroke="#c99a3e" stroke-width="1.5" stroke-dasharray="2 3"/>
-          <circle cx="20" cy="78" r="4" fill="#c99a3e"/>
-          <path d="M16 82 C16 92 24 92 24 82 Z" fill="#6e1124"/>
-          <line x1="36" y1="33" x2="36" y2="105" stroke="#c99a3e" stroke-width="1.5" stroke-dasharray="2 3"/>
-          <circle cx="36" cy="108" r="4" fill="#c99a3e"/>
-          <path d="M32 112 C32 124 40 124 40 112 Z" fill="#6e1124"/>
+          <circle cx="10" cy="32" r="10" fill="#fad2da" opacity="0.9"/>
+          <line x1="20" y1="28" x2="20" y2="75" stroke="#e9cb7a" stroke-width="1.5" stroke-dasharray="2 3"/>
+          <circle cx="20" cy="78" r="4" fill="#e9cb7a"/>
+          <path d="M16 82 C16 92 24 92 24 82 Z" fill="#c99a3e"/>
+          <line x1="36" y1="33" x2="36" y2="105" stroke="#e9cb7a" stroke-width="1.5" stroke-dasharray="2 3"/>
+          <circle cx="36" cy="108" r="4" fill="#e9cb7a"/>
+          <path d="M32 112 C32 124 40 124 40 112 Z" fill="#c99a3e"/>
         </svg>
       </div>
 
       <div class="absolute top-0 right-2 pointer-events-none z-20 scale-x-[-1]">
         <svg class="w-24 h-32 text-pink-300 drop-shadow-sm" viewBox="0 0 100 140" fill="none">
-          <circle cx="20" cy="15" r="14" fill="#f8b4c0" opacity="0.9"/>
+          <circle cx="20" cy="15" r="14" fill="#f8b4c0" opacity="0.95"/>
           <circle cx="20" cy="15" r="8" fill="#e57388"/>
-          <circle cx="36" cy="22" r="11" fill="#fad2da" opacity="0.85"/>
+          <circle cx="36" cy="22" r="11" fill="#fad2da" opacity="0.9"/>
           <circle cx="36" cy="22" r="6" fill="#f096a7"/>
-          <circle cx="10" cy="32" r="10" fill="#fad2da" opacity="0.85"/>
-          <line x1="20" y1="28" x2="20" y2="75" stroke="#c99a3e" stroke-width="1.5" stroke-dasharray="2 3"/>
-          <circle cx="20" cy="78" r="4" fill="#c99a3e"/>
-          <path d="M16 82 C16 92 24 92 24 82 Z" fill="#6e1124"/>
-          <line x1="36" y1="33" x2="36" y2="105" stroke="#c99a3e" stroke-width="1.5" stroke-dasharray="2 3"/>
-          <circle cx="36" cy="108" r="4" fill="#c99a3e"/>
-          <path d="M32 112 C32 124 40 124 40 112 Z" fill="#6e1124"/>
+          <circle cx="10" cy="32" r="10" fill="#fad2da" opacity="0.9"/>
+          <line x1="20" y1="28" x2="20" y2="75" stroke="#e9cb7a" stroke-width="1.5" stroke-dasharray="2 3"/>
+          <circle cx="20" cy="78" r="4" fill="#e9cb7a"/>
+          <path d="M16 82 C16 92 24 92 24 82 Z" fill="#c99a3e"/>
+          <line x1="36" y1="33" x2="36" y2="105" stroke="#e9cb7a" stroke-width="1.5" stroke-dasharray="2 3"/>
+          <circle cx="36" cy="108" r="4" fill="#e9cb7a"/>
+          <path d="M32 112 C32 124 40 124 40 112 Z" fill="#c99a3e"/>
         </svg>
       </div>
 
-      <!-- Sanskrit Mangalacharan Shloka -->
-      <div class="text-center mb-5 relative z-10">
-        <p class="font-hindi text-royal-maroon font-semibold text-xs tracking-wide mb-1">
+      <!-- Sanskrit Mangalacharan Shloka (High-Contrast Bright Gold & Cream) -->
+      <div class="text-center mb-5 relative z-10 px-6 drop-shadow-[0_1px_2px_rgba(0,0,0,0.65)]">
+        <p class="font-hindi text-[#f5dc93] font-bold text-xs tracking-wider mb-1">
           卐 ॥ ॐ श्री गणेशाय नमः ॥ 卐
         </p>
-        <p class="font-hindi text-[11px] text-royal-charcoal/80 leading-relaxed">
+        <p class="font-hindi text-[11.5px] text-royal-cream font-medium leading-relaxed">
           मंगलम् भगवान विष्णुः मंगलम् गरुड़ध्वजः।<br/>
           मंगलम् पुण्डरीकाक्षः मंगलाय तनोऽहरिः॥
         </p>
       </div>
 
       <!-- Grand Palace Arch Gateway -->
-      <div class="relative mx-auto max-w-[370px] rounded-t-[185px] rounded-b-3xl border border-royal-gold/60 bg-gradient-to-b from-white/95 via-[#fcf6f5]/90 to-[#faeeec]/95 p-6 pt-10 pb-8 shadow-[0_20px_50px_rgba(110,17,36,0.12)] overflow-hidden">
+      <div class="relative mx-auto max-w-[370px] rounded-t-[185px] rounded-b-3xl border border-royal-gold/70 bg-gradient-to-b from-white/95 via-[#fcf6f5]/95 to-[#faeeec]/95 p-6 pt-10 pb-8 shadow-[0_20px_50px_rgba(0,0,0,0.45)] overflow-hidden">
         
-        <div class="absolute inset-2.5 rounded-t-[175px] rounded-b-2xl border border-royal-gold/30 pointer-events-none"></div>
+        <div class="absolute inset-2.5 rounded-t-[175px] rounded-b-2xl border border-royal-gold/35 pointer-events-none"></div>
 
         <div class="relative z-10 flex flex-col items-center text-center">
           
           <!-- Top Lord Ganesha Emblem in Delicate Gold Circle -->
-          <div class="w-16 h-16 rounded-full border border-royal-gold/70 bg-white/80 flex items-center justify-center shadow-sm mb-4">
+          <div class="w-16 h-16 rounded-full border border-royal-gold/70 bg-white/90 flex items-center justify-center shadow-sm mb-4">
             <svg class="w-10 h-10 text-royal-gold" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
               <path d="M38 28 L50 14 L62 28 Z" fill="currentColor" fill-opacity="0.15"/>
               <circle cx="50" cy="11" r="2.5" fill="currentColor"/>
@@ -406,52 +403,62 @@
             </svg>
           </div>
 
-          <p class="font-cinzel text-[10px] tracking-[0.28em] text-royal-charcoal/80 font-bold uppercase mb-4">
+          <p class="font-cinzel text-[10px] tracking-[0.28em] text-royal-charcoal/80 font-bold uppercase mb-3">
             TOGETHER WITH THEIR FAMILIES
           </p>
 
-          <!-- Groom's Name: Ritesh -->
-          <h2 class="font-cormorant text-5xl font-semibold text-royal-maroon tracking-wide mb-1 leading-tight">
-            Ritesh
+          <!-- Groom's Name: Ayushman Ritesh Anand -->
+          <h2 class="font-cormorant text-4xl sm:text-[42px] font-semibold text-royal-maroon tracking-wide mb-0.5 leading-tight">
+            Ritesh Anand
           </h2>
-          <p class="font-hindi text-xs font-semibold text-royal-goldDark mb-1">रितेश</p>
+          <p class="font-hindi text-sm font-bold text-royal-goldDark mb-1.5">
+            आयुष्मान रितेश आनंद
+          </p>
 
           <!-- Groom Family -->
           <div class="mb-3">
             <span class="block font-cinzel text-[9px] tracking-[0.22em] text-gray-500 uppercase font-semibold">SON OF</span>
-            <p class="font-montserrat text-xs text-royal-charcoal/85 font-medium mt-0.5">
-              Mr. K.P. Anand &amp; Mrs. Manju Devi
+            <p class="font-montserrat text-xs text-royal-charcoal/90 font-medium mt-0.5">
+              Late Devanand Kumar &amp; Mrs. Chanda Devi
+            </p>
+            <p class="font-hindi text-[11px] text-royal-charcoal/80 font-medium mt-0.5">
+              सुपुत्र : स्व. देवानंद कुमार एवं श्रीमती चंदा देवी
             </p>
           </div>
 
           <!-- Decorative Divider -->
           <div class="flex items-center justify-center gap-3 my-2 w-full">
-            <span class="h-[1px] w-12 bg-royal-gold/40"></span>
+            <span class="h-[1px] w-12 bg-royal-gold/45"></span>
             <span class="font-cormorant italic text-3xl text-royal-gold font-light">&amp;</span>
-            <span class="h-[1px] w-12 bg-royal-gold/40"></span>
+            <span class="h-[1px] w-12 bg-royal-gold/45"></span>
           </div>
 
-          <!-- Bride's Name: Shagun -->
-          <h2 class="font-cormorant text-5xl font-semibold text-royal-maroon tracking-wide mb-1 leading-tight">
-            Shagun
+          <!-- Bride's Name: Ayushmati Shagun Arya -->
+          <h2 class="font-cormorant text-4xl sm:text-[42px] font-semibold text-royal-maroon tracking-wide mb-0.5 leading-tight">
+            Shagun Arya
           </h2>
-          <p class="font-hindi text-xs font-semibold text-royal-goldDark mb-1">शगुन</p>
+          <p class="font-hindi text-sm font-bold text-royal-goldDark mb-1.5">
+            आयुष्मती शगुन आर्या
+          </p>
 
           <!-- Bride Family -->
           <div class="mb-5">
             <span class="block font-cinzel text-[9px] tracking-[0.22em] text-gray-500 uppercase font-semibold">DAUGHTER OF</span>
-            <p class="font-montserrat text-xs text-royal-charcoal/85 font-medium mt-0.5">
-              Mr. R.N. Singh &amp; Mrs. Rekha Singh
+            <p class="font-montserrat text-xs text-royal-charcoal/90 font-medium mt-0.5">
+              Mr. Manikant Prasad &amp; Mrs. Sita Devi
+            </p>
+            <p class="font-hindi text-[11px] text-royal-charcoal/80 font-medium mt-0.5">
+              सुपुत्री : श्री मणिकांत प्रसाद एवं श्रीमती सीता देवी
             </p>
           </div>
 
           <!-- Formal Invitation Line -->
-          <p class="font-cormorant italic text-lg sm:text-xl text-royal-charcoal leading-snug px-3">
+          <p class="font-cormorant italic text-lg sm:text-xl text-royal-charcoal leading-snug px-2">
             request the pleasure of your gracious presence &amp; blessings at their wedding
           </p>
 
           <!-- Scroll Hint -->
-          <div class="mt-8 flex flex-col items-center text-royal-charcoal/70">
+          <div class="mt-7 flex flex-col items-center text-royal-charcoal/70">
             <span class="font-cinzel text-[9px] tracking-[0.28em] uppercase font-bold">SCROLL</span>
             <div class="mt-1.5 animate-bounce">
               <i class="fa-solid fa-chevron-down text-xs text-royal-maroon"></i>
@@ -549,7 +556,7 @@
             </div>
           </div>
           
-          <span id="scrollHintText" class="mt-2.5 font-cinzel text-[10px] tracking-[0.2em] text-royal-maroon font-bold uppercase bg-white/90 px-3.5 py-1 rounded-full border border-royal-gold/50 shadow-xs group-hover:bg-royal-maroon group-hover:text-white transition-colors">
+          <span id="scrollHintText" class="mt-2.5 font-cinzel text-[10px] tracking-[0.2em] text-royal-maroon font-bold uppercase bg-white/90 px-3.5 py-1 rounded-full border border-royal-gold/50 shadow-sm group-hover:bg-royal-maroon group-hover:text-white transition-colors">
             Tap or Pull Tassel
           </span>
         </div>
@@ -575,7 +582,7 @@
 
         <!-- ADD TO CALENDAR Button -->
         <button onclick="downloadCalendarICS()"
-          class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-white hover:bg-royal-maroon text-royal-maroon hover:text-white border border-royal-maroon/60 font-cinzel text-[11px] font-bold tracking-[0.2em] uppercase shadow-xs transition-all active:scale-95">
+          class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-white hover:bg-royal-maroon text-royal-maroon hover:text-white border border-royal-maroon/60 font-cinzel text-[11px] font-bold tracking-[0.2em] uppercase shadow-sm transition-all active:scale-95">
           <i class="fa-regular fa-calendar-plus text-xs"></i>
           ADD TO CALENDAR
         </button>
@@ -585,7 +592,6 @@
 
     <!-- =========================================================
          4. WEDDING FUNCTIONS & EVENTS (KARYAKRAM LIST)
-         Clean, elegant royal list of Haldi, Mehendi, Baraat & Vivaah
     ========================================================== -->
     <section class="fade-reveal py-8 px-5">
       <div class="text-center mb-6">
@@ -600,33 +606,10 @@
 
       <!-- Elegant Vertical Functions List -->
       <div class="space-y-4 max-w-[390px] mx-auto">
-        
-        <!-- EVENT 1: MEHENDI UTSAV -->
-        <div class="bg-white/95 rounded-2xl border border-emerald-300 shadow-sm p-4 relative overflow-hidden flex items-start gap-3.5">
-          <div class="w-11 h-11 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-lg shrink-0 border border-emerald-300 shadow-xs">
-            <i class="fa-solid fa-feather-pointed"></i>
-          </div>
-          <div class="flex-1 text-left">
-            <div class="flex items-center justify-between">
-              <span class="font-cinzel text-[10px] font-bold text-emerald-800 tracking-wider uppercase">
-                Monday · 07 Dec 2026
-              </span>
-              <span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 font-montserrat text-[9.5px] font-semibold">
-                Evening
-              </span>
-            </div>
-            <h4 class="font-cormorant text-xl font-bold text-royal-maroon mt-0.5">
-              Mehendi Utsav (मेहंदी उत्सव)
-            </h4>
-            <p class="font-montserrat text-xs text-royal-charcoal/80 mt-1">
-              Dev Enclave, Purvi Mahavir Colony, Beur, Patna
-            </p>
-          </div>
-        </div>
 
-        <!-- EVENT 2: MANDAPACHHADAN, HALDI KALASH & GHRITDHARI -->
+        <!-- EVENT 1: MANDAPACHHADAN, HALDI KALASH & GHRITDHARI -->
         <div class="bg-white/95 rounded-2xl border border-amber-300 shadow-sm p-4 relative overflow-hidden flex items-start gap-3.5">
-          <div class="w-11 h-11 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center text-lg shrink-0 border border-amber-300 shadow-xs">
+          <div class="w-11 h-11 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center text-lg shrink-0 border border-amber-300 shadow-sm">
             <i class="fa-solid fa-sun"></i>
           </div>
           <div class="flex-1 text-left">
@@ -650,9 +633,9 @@
           </div>
         </div>
 
-        <!-- EVENT 3: BARAAT PRASTHAN -->
+        <!-- EVENT 2: BARAAT PRASTHAN -->
         <div class="bg-white/95 rounded-2xl border border-rose-300 shadow-sm p-4 relative overflow-hidden flex items-start gap-3.5">
-          <div class="w-11 h-11 rounded-full bg-rose-100 text-rose-700 flex items-center justify-center text-lg shrink-0 border border-rose-300 shadow-xs">
+          <div class="w-11 h-11 rounded-full bg-rose-100 text-rose-700 flex items-center justify-center text-lg shrink-0 border border-rose-300 shadow-sm">
             <i class="fa-solid fa-horse"></i>
           </div>
           <div class="flex-1 text-left">
@@ -671,12 +654,12 @@
               शुभ बारात प्रस्थान — संध्या ६:०० बजे
             </p>
             <p class="font-montserrat text-xs text-royal-charcoal/80 mt-1">
-              Dev Enclave, Beur se New Durga Marriage Hall
+              Dev Enclave, Beur to New Durga Marriage Hall
             </p>
           </div>
         </div>
 
-        <!-- EVENT 4: SHUBH VIVAAH & JAIMALA -->
+        <!-- EVENT 3: SHUBH VIVAAH & JAIMALA -->
         <div class="bg-gradient-to-r from-[#6e1124] to-[#4a0816] text-white rounded-2xl border border-royal-gold/70 shadow-md p-4 relative overflow-hidden flex items-start gap-3.5">
           <div class="w-11 h-11 rounded-full bg-royal-gold/20 text-royal-goldLight flex items-center justify-center text-lg shrink-0 border border-royal-gold">
             <i class="fa-solid fa-fire-flame-curved"></i>
@@ -699,9 +682,9 @@
           </div>
         </div>
 
-        <!-- EVENT 5: PRITIBHOJ / DINNER -->
+        <!-- EVENT 4: PRITIBHOJ / DINNER -->
         <div class="bg-white/95 rounded-2xl border border-royal-gold/60 shadow-sm p-4 relative overflow-hidden flex items-start gap-3.5">
-          <div class="w-11 h-11 rounded-full bg-amber-50 text-royal-goldDark flex items-center justify-center text-lg shrink-0 border border-royal-gold/50 shadow-xs">
+          <div class="w-11 h-11 rounded-full bg-amber-50 text-royal-goldDark flex items-center justify-center text-lg shrink-0 border border-royal-gold/50 shadow-sm">
             <i class="fa-solid fa-utensils"></i>
           </div>
           <div class="flex-1 text-left">
@@ -717,7 +700,7 @@
               Pritibhoj (प्रीतिभोज)
             </h4>
             <p class="font-montserrat text-xs text-royal-charcoal/80 mt-1">
-              New Durga Marriage Hall (उर्जा एडिटोरियम के बगल में)
+              New Durga Marriage Hall (ऊर्जा ऑडिटोरियम के बगल में)
             </p>
           </div>
         </div>
@@ -749,7 +732,7 @@
             width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
           </iframe>
           <a href="https://maps.app.goo.gl/MCxnYFpn644DBQfv6" target="_blank" rel="noopener noreferrer"
-            class="absolute bottom-2.5 left-3 bg-white/95 backdrop-blur-xs px-3 py-1.5 rounded-xl border border-royal-gold/50 shadow-md flex items-center gap-2 text-royal-maroon hover:bg-royal-maroon hover:text-white transition-colors">
+            class="absolute bottom-2.5 left-3 bg-white/95 backdrop-blur-sm px-3 py-1.5 rounded-xl border border-royal-gold/50 shadow-md flex items-center gap-2 text-royal-maroon hover:bg-royal-maroon hover:text-white transition-colors">
             <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
             <span class="font-montserrat text-[10px] font-bold">Open Full Screen Map</span>
           </a>
@@ -761,7 +744,7 @@
             New Durga Marriage Hall
           </h4>
           <p class="font-hindi text-xs font-semibold text-royal-goldDark mt-0.5">
-            “न्यू दुर्गा मैरेज हॉल” (उर्जा एडिटोरियम के बगल में)
+            “न्यू दुर्गा मैरेज हॉल” (ऊर्जा ऑडिटोरियम के बगल में)
           </p>
           <p class="font-montserrat text-xs text-royal-charcoal/80 mt-1.5 leading-relaxed">
             Beside Urja Auditorium, Shastri Nagar,<br/>
@@ -777,7 +760,7 @@
             </a>
 
             <button onclick="copyAddressToClipboard()"
-              class="flex items-center justify-center gap-2 py-3 px-2 rounded-full bg-white hover:bg-royal-blush text-royal-maroon border border-royal-maroon/60 font-cinzel text-[11px] font-bold tracking-wider uppercase shadow-xs transition-transform active:scale-95">
+              class="flex items-center justify-center gap-2 py-3 px-2 rounded-full bg-white hover:bg-royal-blush text-royal-maroon border border-royal-maroon/60 font-cinzel text-[11px] font-bold tracking-wider uppercase shadow-sm transition-transform active:scale-95">
               <i class="fa-regular fa-copy"></i>
               COPY ADDRESS
             </button>
@@ -788,7 +771,7 @@
     </section>
 
     <!-- =========================================================
-         6. WARM BLESSINGS & HOST FOOTER (NO WHATSAPP SHARE BUTTON)
+         6. WARM BLESSINGS & HOST FOOTER
     ========================================================== -->
     <footer class="fade-reveal pt-4 pb-14 px-5 text-center relative">
       <div class="bg-gradient-to-b from-[#580b19] to-[#38030e] text-royal-cream rounded-3xl border border-royal-gold/60 p-6 shadow-xl relative overflow-hidden">
@@ -846,7 +829,7 @@
   <!-- Background Music Audio Element (Plays Gentle Festive Wedding Flute & Shehnai) -->
   <audio id="weddingBgmAudio" loop preload="auto">
     <source src="wedding-music.mp3" type="audio/mpeg">
-    <source src="shehnai.mp3" type="audio/mpeg">
+    <source src="shehnai.mp3" type="audio/mpeg" onerror="initWebAudioSynth()">
   </audio>
 
   <!-- =========================================================
@@ -904,8 +887,7 @@
         bgmAudio.volume = 0.55;
         const playPromise = bgmAudio.play();
         if (playPromise !== undefined) {
-          playPromise.catch((err) => {
-            console.warn('Audio play restricted, falling back to Web Audio:', err);
+          playPromise.catch(() => {
             initWebAudioSynth();
           });
         }
@@ -941,6 +923,7 @@
     }
 
     function initWebAudioSynth() {
+      if (!isPlaying) return;
       try {
         if (!webAudioCtx) {
           webAudioCtx = new (window.AudioContext || window.webkitAudioContext)();
@@ -974,7 +957,7 @@
       }
     }
 
-    // "Pull to Reveal" Royal Parchment Scroll Toggle
+    // "Pull to Reveal" Royal Parchment Scroll Toggle (Tap + Touch Pull)
     let isScrollOpen = false;
     function toggleScrollReveal() {
       const sheet = document.getElementById('parchmentSheet');
@@ -990,6 +973,19 @@
         hint.innerHTML = 'Tap or Pull Tassel';
       }
     }
+
+    const latkanEl = document.getElementById('latkanTrigger');
+    let touchStartY = 0;
+    latkanEl.addEventListener('touchstart', (e) => {
+      touchStartY = e.touches[0].clientY;
+    }, { passive: true });
+    latkanEl.addEventListener('touchend', (e) => {
+      const deltaY = e.changedTouches[0].clientY - touchStartY;
+      if (Math.abs(deltaY) > 25) {
+        e.preventDefault();
+        toggleScrollReveal();
+      }
+    });
 
     // Live Countdown Timer (Target: 09 December 2026, 18:00 IST)
     function updateLiveCountdown() {
@@ -1022,14 +1018,14 @@
       const ics = [
         'BEGIN:VCALENDAR',
         'VERSION:2.0',
-        'PRODID:-//Shubh Vivaah//Ritesh Weds Shagun//EN',
+        'PRODID:-//Shubh Vivaah//Ritesh Anand Weds Shagun Arya//EN',
         'BEGIN:VEVENT',
         `UID:ritesh-shagun-wedding-${Date.now()}@shubhvivaah.com`,
         'DTSTAMP:20261101T120000Z',
         'DTSTART:20261209T123000Z',
         'DTEND:20261209T213000Z',
-        'SUMMARY:Shubh Vivaah: Ritesh & Shagun Wedding Ceremony',
-        'DESCRIPTION:You are cordially invited to grace the auspicious wedding ceremony & Pritibhoj of Ritesh & Shagun. Baraat departs at 6:00 PM from Dev Enclave, Beur. Hosted by Rahul Anand & Family (9386814642).',
+        'SUMMARY:Shubh Vivaah: Ritesh Anand & Shagun Arya Wedding Ceremony',
+        'DESCRIPTION:You are cordially invited to grace the auspicious wedding ceremony & Pritibhoj of Ayushman Ritesh Anand & Ayushmati Shagun Arya. Baraat departs at 6:00 PM from Dev Enclave, Beur. Hosted by Rahul Anand & Family (9386814642).',
         'LOCATION:New Durga Marriage Hall, Beside Urja Auditorium, Shastri Nagar, Patna, Bihar 801103',
         'END:VEVENT',
         'END:VCALENDAR'
@@ -1039,7 +1035,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = 'Ritesh_Weds_Shagun_Wedding_09Dec2026.ics';
+      a.download = 'Ritesh_Anand_Weds_Shagun_Arya_09Dec2026.ics';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -1100,6 +1096,7 @@
 
     class FallingPetal {
       constructor(burst = false) {
+        this.isBurst = burst;
         this.init(burst);
       }
       init(burst = false) {
@@ -1118,8 +1115,12 @@
         this.x += this.vx + Math.sin(this.angle) * 0.5;
         this.angle += this.angularSpeed;
         if (this.y > canvas.height + 25) {
+          if (this.isBurst && petals.length > 24) {
+            return false;
+          }
           this.init(false);
         }
+        return true;
       }
       draw() {
         ctx.save();
@@ -1151,17 +1152,18 @@
       for (let i = 0; i < count; i++) {
         petals.push(new FallingPetal(true));
       }
-      if (petals.length > 80) {
-        petals.splice(0, petals.length - 80);
+      if (petals.length > 75) {
+        petals.splice(0, petals.length - 75);
       }
     }
 
     function renderPetalsLoop() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-      for (let i = 0; i < petals.length; i++) {
-        petals[i].update();
-        petals[i].draw();
-      }
+      petals = petals.filter((p) => {
+        const keep = p.update();
+        if (keep) p.draw();
+        return keep;
+      });
       requestAnimationFrame(renderPetalsLoop);
     }
 
